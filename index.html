@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Lagom Café – место идеального баланса. Кофе, чай, десерты." />
+  <title>Lagom Café</title>
+
+  <!-- Favicon emoji -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>☕</text></svg>" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Philosopher:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+
+  <!-- NAVIGATION -->
+  <nav class="navbar" id="navbar" aria-label="Main navigation">
+    <div class="container navbar__inner">
+
+      <a href="#hero" class="navbar__logo" aria-label="Lagom – вернуться наверх">Lagom</a>
+
+      <ul class="navbar__links" role="list">
+        <li><a href="#about"   data-i18n="nav_about">О нас</a></li>
+        <li><a href="#menu"    data-i18n="nav_menu">Меню</a></li>
+        <li><a href="#address" data-i18n="nav_address">Адрес</a></li>
+        <li><a href="#gallery" data-i18n="nav_gallery">Галерея</a></li>
+      </ul>
+
+      <div class="navbar__right">
+        <div class="lang-switcher" role="group" aria-label="Выбор языка">
+          <button class="lang-btn active" data-lang="ru" aria-label="Русский">RU</button>
+          <button class="lang-btn"        data-lang="kz" aria-label="Қазақша">KZ</button>
+        </div>
+        <button class="hamburger" id="hamburger" aria-label="Меню" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+
+    </div>
+  </nav>
+
+  <!-- Mobile Menu Overlay -->
+  <div class="mobile-menu" id="mobileMenu" role="dialog" aria-label="Мобильное меню">
+    <a href="#about"   data-i18n="nav_about">О нас</a>
+    <a href="#menu"    data-i18n="nav_menu">Меню</a>
+    <a href="#address" data-i18n="nav_address">Адрес</a>
+    <a href="#gallery" data-i18n="nav_gallery">Галерея</a>
+    <div class="lang-switcher" role="group" aria-label="Выбор языка">
+      <button class="lang-btn active" data-lang="ru">RU</button>
+      <button class="lang-btn"        data-lang="kz">KZ</button>
+    </div>
+  </div>
+
+
+  <!-- HERO -->
+  <section class="hero" id="hero" aria-label="Главный баннер">
+    <div class="hero__bg" role="img" aria-label="Атмосфера кафе"></div>
+
+    <div class="hero__content">
+      <span class="hero__eyebrow" data-i18n="hero_eyebrow">Добро пожаловать</span>
+      <h1 class="hero__title">Lagom</h1>
+      <p class="hero__quote" data-i18n="hero_quote">
+        «Не слишком много, не слишком мало – ровно столько, сколько нужно»
+      </p>
+    </div>
+
+    <div class="hero__scroll" aria-hidden="true">
+      <div class="hero__scroll-line"></div>
+      <span>scroll</span>
+    </div>
+  </section>
+
+
+  <!-- ABOUT -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="about__grid">
+
+        <div class="about__image-wrap reveal">
+          <img
+            src="images/gal7.avif"
+            alt="Интерьер кафе Lagom"
+            loading="lazy"
+            width="800"
+            height="1000"
+          />
+          <div class="about__image-accent" aria-hidden="true"></div>
+        </div>
+
+        <div class="about__text">
+          <span class="section-label reveal" data-i18n="about_label">О нас</span>
+          <h2 class="section-title reveal reveal-delay-1" data-i18n="about_title">
+            Кафе, где <em>баланс</em> – это философия
+          </h2>
+          <p class="reveal reveal-delay-2" data-i18n="about_p1">
+            Lagom – это место, где каждая деталь продумана с заботой. Мы черпаем вдохновение из шведской концепции «лагом» – состояния идеального равновесия, когда ничего нет лишнего и ничего не упущено.
+          </p>
+          <p class="reveal reveal-delay-3" data-i18n="about_p2">
+            Наше меню создавалось с той же философией: отборные зёрна, натуральные ингредиенты, домашняя выпечка. Здесь можно замедлиться, насладиться моментом и найти свой баланс.
+          </p>
+
+          <div class="hours-grid reveal reveal-delay-4" role="list" aria-label="Часы работы">
+            <div class="hours-item" role="listitem">
+              <span class="hours-item__day" data-i18n="hours_mon">Пн – Пт</span>
+              <span class="hours-item__time" data-i18n="hours_time1">9:00 – 23:00</span>
+            </div>
+            <div class="hours-item" role="listitem">
+              <span class="hours-item__day" data-i18n="hours_sat">Суббота</span>
+              <span class="hours-item__time" data-i18n="hours_time2">12:00 – 2:00</span>
+            </div>
+            <div class="hours-item" role="listitem">
+              <span class="hours-item__day" data-i18n="hours_sun">Воскресенье</span>
+              <span class="hours-item__time" data-i18n="hours_time3">12:00 – 22:00</span>
+            </div>
+            <div class="hours-item" role="listitem">
+              <span class="hours-item__day">☕</span>
+              <span class="hours-item__time" style="font-size:0.9rem; font-style:italic; color:var(--color-latte)">Lagom</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- MENU -->
+  <section class="menu" id="menu">
+    <div class="container">
+
+      <span class="section-label reveal" data-i18n="menu_label">Меню</span>
+      <h2 class="section-title reveal reveal-delay-1" data-i18n="menu_title">Всё самое <em>вкусное</em></h2>
+
+      <!-- Tabs -->
+      <div class="menu__tabs reveal reveal-delay-2" role="tablist" aria-label="Категории меню">
+        <button class="tab-btn active" data-tab="coffee" role="tab" aria-selected="true"  aria-controls="tab-coffee"  data-i18n="cat_coffee">Кофе</button>
+        <button class="tab-btn"        data-tab="tea"    role="tab" aria-selected="false" aria-controls="tab-tea"     data-i18n="cat_tea">Чай</button>
+        <button class="tab-btn"        data-tab="dessert"role="tab" aria-selected="false" aria-controls="tab-dessert" data-i18n="cat_dessert">Десерты</button>
+        <button class="tab-btn"        data-tab="drinks" role="tab" aria-selected="false" aria-controls="tab-drinks"  data-i18n="cat_drinks">Напитки</button>
+      </div>
+
+      <!-- Coffee Panel -->
+      <div class="menu__panel active" id="tab-coffee" role="tabpanel">
+        <article class="menu-card">
+          <div class="menu-card__icon">☕</div>
+          <h3 class="menu-card__name">Espresso</h3>
+          <p  class="menu-card__desc" data-i18n="espresso_desc">Классический ристретто из зерён Single Origin</p>
+          <span class="menu-card__price">800 ₸</span>
+        </article>
+        <article class="menu-card">
+          <div class="menu-card__icon">☕</div>
+          <h3 class="menu-card__name">Americano</h3>
+          <p  class="menu-card__desc" data-i18n="americano_desc">Мягкий, насыщенный, с тонкой горчинкой</p>
+          <span class="menu-card__price">900 ₸</span>
+        </article>
+        <article class="menu-card">
+          <div class="menu-card__icon">☕</div>
+          <h3 class="menu-card__name">Cappuccino</h3>
+          <p  class="menu-card__desc" data-i18n="cappuccino_desc">Идеальный баланс эспрессо и молочной пены</p>
+          <span class="menu-card__price">1 100 ₸</span>
+        </article>
+        <article class="menu-card">
+          <div class="menu-card__icon">🥛</div>
+          <h3 class="menu-card__name">Latte</h3>
+          <p  class="menu-card__desc" data-i18n="latte_desc">Нежный, бархатистый, с рисунком латте-арт</p>
+          <span class="menu-card__price">1 200 ₸</span>
+        </article>
+        <article class="menu-card">
+          <div class="menu-card__icon">☕</div>
+          <h3 class="menu-card__name">Flat White</h3>
+          <p  class="menu-card__desc" data-i18n="flat_desc">Двойной эспрессо и бархатное молоко</p>
+          <span class="menu-card__price">1 300 ₸</span>
+        </article>
+        <article class="menu-card">
+          <div class="menu-card__icon">☕</div>
+          <h3 class="menu-card__name">Cortado</h3>
+          <p  class="menu-card__desc" data-i18n="cortado_desc">Равные части эспрессо и тёплого молока</p>
+          <span class="menu-card__price">1 000 ₸</span>
+        </article>
+      </div>
+
+      <!-- Tea Panel -->
+      <div class="menu__panel" id="tab-tea" role="tabpanel">
+        <article class="menu-card">
+          <div class="menu-card__icon">🍵</div>
+          <h3 class="menu-card__name">Matcha Latte</h3>
+          <p  class="menu-card__desc" data-i18n="matcha_desc">Церемониальный маття из Удзи, Япония</p>
+          <span class="menu-card__price">1 400 ₸</span>
+        </article>
+        <article class="menu-card">
+          <div class="menu-card__icon">🌸</div>
+          <h3 class="menu-card__name">Jasmine Oolong</h3>
+          <p  class="menu-card__desc" data-i18n="jasmine_desc">Жасминовый улун с нежным ароматом</p>
+          <span class="menu-card__price">1 100 ₸</span>
+        </article>
+        <article class="menu-card">
+          <div class="menu-card__icon">🌼</div>
+          <h3 class="menu-card__name">Chamomile Honey</h3>
+          <p  class="menu-card__desc" data-i18n="chamomile_desc">Расслабляющий травяной сбор с мёдом</p>
+          <span class="menu-card__price">950 ₸</span>
+        </article>
+        <article class="menu-card">
+          <div class="menu-card__icon">🫚</div>
+          <h3 class="menu-card__name">Ginger Lemon</h3>
+          <p  class="menu-card__desc" data-i18n="ginger_desc">Имбирь, лимон, мёд – классическое трио</p>
+          <span class="menu-card__price">1 000 ₸</span>
+        </article>
+        <article class="menu-card">
+          <div class="menu-card__icon">🍃</div>
+          <h3 class="menu-card__name">Taiwan Oolong</h3>
+          <p  class="menu-card__desc" data-i18n="oolong_desc">Тайваньский улун с цветочными нотами</p>
+          <span class="menu-card__price">1 200 ₸</span>
+        </article>
+        <article class="menu-card">
+          <div class="menu-card__icon">🌿</div>
+          <h3 class="menu-card__name">Mint Sea Salt</h3>
+          <p  class="menu-card__desc" data-i18n="mint_desc">Освежающая мята со щепоткой морской соли</p>
+          <span class="menu-card__price">850 ₸</span>
+        </article>
+      </div>
+
+      <!-- Dessert Panel -->
+      <div class="menu__panel" id="tab-dessert" role="tabpanel">
+        <article class="menu-card">
+          <div class="menu-card__icon">🥐</div>
+          <h3 class="menu-card__name">Croissant</h3>
+          <p  class="menu-card__desc" data-i18n="croissant_desc">Слоёный круассан с маслом Бретань</p>
+          <span class="menu-card__price">950 ₸</span>
+        </article>
+        <article class="menu-card">
+          <div class="menu-card__icon">🍰</div>
+          <h3 class="menu-card__name">Cheesecake NY</h3>
+          <p  class="menu-card__desc" data-i18n="cheesecake_desc">Нью-Йоркский чизкейк с ягодным кули</p>
+          <span class="menu-card__price">1 500 ₸</span>
+        </article>
+        <article class="menu-card">
+          <div class="menu-card__icon">🍡</div>
+          <h3 class="menu-card__name">Mochi</h3>
+          <p  class="menu-card__desc" data-i18n="mochi_desc">Японские рисовые пирожные моти</p>
+          <span class="menu-card__price">600 ₸</span>
+        </article>
+        <article class="menu-card">
+          <div class="menu-card__icon">🍮</div>
+          <h3 class="menu-card__name">Tiramisu</h3>
+          <p  class="menu-card__desc" data-i18n="tiramisu_desc">Классический тирамису со свежим маскарпоне</p>
+          <span class="menu-card__price">1 400 ₸</span>
+        </article>
+        <article class="menu-card">
+          <div class="menu-card__icon">🍫</div>
+          <h3 class="menu-card__name">Éclair</h3>
+          <p  class="menu-card__desc" data-i18n="eclair_desc">Эклер с кремом патисьер и глазурью</p>
+          <span class="menu-card__price">850 ₸</span>
+        </article>
+        <article class="menu-card">
+          <div class="menu-card__icon">🍋</div>
+          <h3 class="menu-card__name">Lemon Tart</h3>
+          <p  class="menu-card__desc" data-i18n="tart_desc">Тарталетка с лимонным кёрдом и меренгой</p>
+          <span class="menu-card__price">1 100 ₸</span>
+        </article>
+      </div>
+
+      <!-- Drinks Panel -->
+      <div class="menu__panel" id="tab-drinks" role="tabpanel">
+        <article class="menu-card">
+          <div class="menu-card__icon">🍋</div>
+          <h3 class="menu-card__name">Lavender Lemonade</h3>
+          <p  class="menu-card__desc" data-i18n="lemonade_desc">Свежевыжатый лимонад с лавандой</p>
+          <span class="menu-card__price">1 000 ₸</span>
+        </article>
+        <article class="menu-card">
+          <div class="menu-card__icon">🥭</div>
+          <h3 class="menu-card__name">Mango Smoothie</h3>
+          <p  class="menu-card__desc" data-i18n="smoothie_desc">Манго, банан, кокосовое молоко</p>
+          <span class="menu-card__price">1 300 ₸</span>
+        </article>
+        <article class="menu-card">
+          <div class="menu-card__icon">🫧</div>
+          <h3 class="menu-card__name">Sparkling Water</h3>
+          <p  class="menu-card__desc" data-i18n="sparkling_desc">Газированная вода с фруктовым сиропом</p>
+          <span class="menu-card__price">700 ₸</span>
+        </article>
+        <article class="menu-card">
+          <div class="menu-card__icon">🧊</div>
+          <h3 class="menu-card__name">Cold Brew</h3>
+          <p  class="menu-card__desc" data-i18n="coldbrew_desc">Холодный brew 18 часов настаивания</p>
+          <span class="menu-card__price">1 400 ₸</span>
+        </article>
+        <article class="menu-card">
+          <div class="menu-card__icon">🥤</div>
+          <h3 class="menu-card__name">Milkshake</h3>
+          <p  class="menu-card__desc" data-i18n="milkshake_desc">Молочный шейк на основе ванильного мороженого</p>
+          <span class="menu-card__price">1 200 ₸</span>
+        </article>
+        <article class="menu-card">
+          <div class="menu-card__icon">🥛</div>
+          <h3 class="menu-card__name">Ayran</h3>
+          <p  class="menu-card__desc" data-i18n="ayran_desc">Домашний айран из фермерского йогурта</p>
+          <span class="menu-card__price">600 ₸</span>
+        </article>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ADDRESS -->
+  <section class="address" id="address">
+    <div class="container">
+      <div class="address__grid">
+
+        <div class="address__info">
+          <span class="section-label reveal" data-i18n="address_label">Адрес</span>
+          <h2 class="section-title reveal reveal-delay-1" data-i18n="address_title">
+            Найдите <em>нас</em>
+          </h2>
+
+          <address style="font-style:normal; display:contents;">
+
+            <div class="address__detail reveal reveal-delay-2">
+              <div class="address__detail-icon" aria-hidden="true">📍</div>
+              <div class="address__detail-text">
+                <strong data-i18n="addr_street_lbl">Адрес</strong>
+                <span data-i18n="address_street">г. Уральск</span>
+              </div>
+            </div>
+
+            <div class="address__detail reveal reveal-delay-3">
+              <div class="address__detail-icon" aria-hidden="true">📞</div>
+              <div class="address__detail-text">
+                <strong data-i18n="addr_phone_lbl">Телефон</strong>
+                <span>
+                  <a href="tel:+77271234567" data-i18n="address_phone" style="color:inherit">+7 (000) 000-00-00</a>
+                </span>
+              </div>
+            </div>
+
+            <div class="address__detail reveal reveal-delay-4">
+              <div class="address__detail-icon" aria-hidden="true">✉️</div>
+              <div class="address__detail-text">
+                <strong data-i18n="addr_email_lbl">Email</strong>
+                <span>
+                  <a href="mailto:hello@lagom.kz" data-i18n="address_email" style="color:inherit">hello@lagom.kz</a>
+                </span>
+              </div>
+            </div>
+
+          </address>
+        </div>
+
+        <!-- 2GIS Embedded Map -->
+        <div class="map-wrap reveal reveal-delay-2">
+          <iframe
+            title="Lagom Café на карте 2GIS"
+            src="https://makemap.2gis.ru/widget?data=eJw1j8tuwyAQRf9lukWRwfiBPyBVd9lVapWFFaYtEvYgPJGSWv73jrHKanQP3DmsQNljRv-KNCHngAsMnyvwMyEMcMaR7xlBQcqUMHPhggPHnQvwuNxySBxoPoIbRcoyvlSm119Gkt-32eMDBl39n03B97HwWeqObRcKM5cGkQrzyEWm0ae6s7pySiajW2PNVd4HD0Nj9HZVMI3pQks4FFaIIwva79rGOdP3XV2Z2iqIOy91rdOus23temdaESSaRK-RWvkMxfj-gxg_Ssr5jtsffdpZfQ"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            allow="geolocation"
+            aria-label="Интерактивная карта с расположением кафе"
+          ></iframe>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- GALLERY -->
+  <section class="gallery" id="gallery">
+    <div class="container">
+      <span class="section-label reveal" data-i18n="gallery_label">Галерея</span>
+      <h2 class="section-title reveal reveal-delay-1" data-i18n="gallery_title">Атмосфера <em>Lagom</em></h2>
+
+      <div class="gallery__grid reveal reveal-delay-2">
+
+        <div class="gallery__item">
+          <img
+            src="images/gal1.avif"
+            alt="Уютная атмосфера кафе"
+            loading="lazy"
+            width="800" height="600"
+          />
+        </div>
+        <div class="gallery__item">
+          <img
+            src="images/gal2.avif"
+            alt="Латте с арт-рисунком"
+            loading="lazy"
+            width="900" height="600"
+          />
+        </div>
+        <div class="gallery__item">
+          <img
+            src="images/gal3.avif"
+            alt="Выпечка и десерты"
+            loading="lazy"
+            width="600" height="600"
+          />
+        </div>
+        <div class="gallery__item">
+          <img
+            src="images/gal4.avif"
+            alt="Детали интерьера"
+            loading="lazy"
+            width="600" height="600"
+          />
+        </div>
+        <div class="gallery__item">
+          <img
+            src="images/gal5.avif"
+            alt="Матча латте"
+            loading="lazy"
+            width="800" height="600"
+          />
+        </div>
+        <div class="gallery__item">
+          <img
+            src="images/gal6.avif"
+            alt="Чайная церемония"
+            loading="lazy"
+            width="600" height="600"
+          />
+        </div>
+        <div class="gallery__item">
+          <img
+            src="images/gal7.avif"
+            alt="Тирамису"
+            loading="lazy"
+            width="900" height="600"
+          />
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Просмотр фото">
+    <button class="lightbox__close" id="lightboxClose" aria-label="Закрыть">✕</button>
+    <img id="lightboxImg" src="" alt="Просмотр фотографии" />
+  </div>
+
+
+  <!-- FOOTER -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer__inner">
+
+        <div class="footer__brand">
+          <h2>Lagom</h2>
+          <p data-i18n="footer_tagline">Философия баланса в каждой чашке</p>
+        </div>
+
+        <nav class="footer__col" aria-label="Разделы сайта">
+          <h4 data-i18n="footer_nav_lbl">Навигация</h4>
+          <ul role="list">
+            <li><a href="#about"   data-i18n="nav_about">О нас</a></li>
+            <li><a href="#menu"    data-i18n="nav_menu">Меню</a></li>
+            <li><a href="#address" data-i18n="nav_address">Адрес</a></li>
+            <li><a href="#gallery" data-i18n="nav_gallery">Галерея</a></li>
+          </ul>
+        </nav>
+
+        <div class="footer__col">
+          <h4 data-i18n="footer_contact_lbl">Контакты</h4>
+          <ul role="list">
+            <li><a href="tel:+77271234567" data-i18n="address_phone">+7 (000) 000-00-00</a></li>
+            <li><a href="mailto:hello@lagom.kz" data-i18n="address_email">hello@lagom.kz</a></li>
+            <li data-i18n="address_street">г. Уральск</li>
+          </ul>
+          <div class="footer__social" aria-label="Социальные сети">
+            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+              <span aria-hidden="true">📸</span>
+            </a>
+            <a href="https://wa.me/70000000000" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+              <span aria-hidden="true">💬</span>
+            </a>
+            <a href="tel:+70000000000" aria-label="Позвонить нам">
+              <span aria-hidden="true">📞</span>
+            </a>
+          </div>
+        </div>
+
+      </div>
+
+      <p class="footer__bottom" data-i18n="footer_copy">
+        © 2025 Lagom Café. Все права защищены.<br>
+        Сайт сделан исключительно для демонстрационных целей. Любое сходство с реальными заведениями или контактами является случайным.
+      </p>
+    </div>
+  </footer>
+
+
+  <!-- JavaScript -->
+  <script src="js/main.js"></script>
+
+</body>
+</html>
